@@ -1,0 +1,1 @@
+-keep class com.teste.screencapture.service.** { *; }

@@ -1,0 +1,183 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.teste.screencapture"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:4:5-77
+11-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:5:5-77
+12-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+13-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:6:5-94
+13-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:6:22-91
+14    <uses-permission
+14-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:7:5-8:38
+15        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+15-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:7:22-78
+16        android:maxSdkVersion="28" />
+16-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:8:9-35
+17    <uses-permission
+17-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:9:5-10:38
+18        android:name="android.permission.READ_EXTERNAL_STORAGE"
+18-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:9:22-77
+19        android:maxSdkVersion="32" />
+19-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:10:9-35
+20
+21    <permission
+21-->[androidx.core:core:1.13.1] C:\Users\lucas\.gradle\caches\8.13\transforms\8054b3f99063010e2d72d4330b9e0823\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+22        android:name="com.teste.screencapture.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.13.1] C:\Users\lucas\.gradle\caches\8.13\transforms\8054b3f99063010e2d72d4330b9e0823\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.13.1] C:\Users\lucas\.gradle\caches\8.13\transforms\8054b3f99063010e2d72d4330b9e0823\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.teste.screencapture.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.13.1] C:\Users\lucas\.gradle\caches\8.13\transforms\8054b3f99063010e2d72d4330b9e0823\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.13.1] C:\Users\lucas\.gradle\caches\8.13\transforms\8054b3f99063010e2d72d4330b9e0823\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:12:5-50:19
+28        android:allowBackup="true"
+28-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:13:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.13.1] C:\Users\lucas\.gradle\caches\8.13\transforms\8054b3f99063010e2d72d4330b9e0823\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+30        android:extractNativeLibs="false"
+31        android:icon="@drawable/ic_launcher"
+31-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:14:9-45
+32        android:label="@string/app_name"
+32-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:15:9-41
+33        android:supportsRtl="true"
+33-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:16:9-35
+34        android:theme="@style/AppTheme" >
+34-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:17:9-40
+35        <activity
+35-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:19:9-26:20
+36            android:name="com.teste.screencapture.ui.MainActivity"
+36-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:20:13-44
+37            android:exported="true" >
+37-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:21:13-36
+38            <intent-filter>
+38-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:22:13-25:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:23:17-69
+39-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:23:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:24:17-77
+41-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:24:27-74
+42            </intent-filter>
+43        </activity>
+44        <activity
+44-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:28:9-30:40
+45            android:name="com.teste.screencapture.ui.AccessibilityGuideActivity"
+45-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:29:13-58
+46            android:exported="false" />
+46-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:30:13-37
+47
+48        <service
+48-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:32:9-43:19
+49            android:name="com.teste.screencapture.service.CaptureAccessibilityService"
+49-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:33:13-64
+50            android:exported="true"
+50-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:36:13-36
+51            android:label="@string/accessibility_service_label"
+51-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:34:13-64
+52            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+52-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:35:13-79
+53            <intent-filter>
+53-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:37:13-39:29
+54                <action android:name="android.accessibilityservice.AccessibilityService" />
+54-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:38:17-92
+54-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:38:25-89
+55            </intent-filter>
+56
+57            <meta-data
+57-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:40:13-42:72
+58                android:name="android.accessibilityservice"
+58-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:41:17-60
+59                android:resource="@xml/accessibility_service_config" />
+59-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:42:17-69
+60        </service>
+61        <service
+61-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:45:9-48:40
+62            android:name="com.teste.screencapture.service.ScreenProjectionService"
+62-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:46:13-60
+63            android:exported="false"
+63-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:48:13-37
+64            android:foregroundServiceType="mediaProjection" />
+64-->C:\Users\lucas\OneDrive\Documentos\teste\app\src\main\AndroidManifest.xml:47:13-60
+65
+66        <provider
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+67            android:name="androidx.startup.InitializationProvider"
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+68            android:authorities="com.teste.screencapture.androidx-startup"
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+69            android:exported="false" >
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+70            <meta-data
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+72                android:value="androidx.startup" />
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\lucas\.gradle\caches\8.13\transforms\a3ba4ea2698a6761a5569f58c0290532\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\lucas\.gradle\caches\8.13\transforms\dd50fad20e3e1aa803f9390083714b8d\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+74-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\lucas\.gradle\caches\8.13\transforms\dd50fad20e3e1aa803f9390083714b8d\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+75                android:value="androidx.startup" />
+75-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\lucas\.gradle\caches\8.13\transforms\dd50fad20e3e1aa803f9390083714b8d\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+78                android:value="androidx.startup" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+79        </provider>
+80
+81        <receiver
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+82            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+83            android:directBootAware="false"
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+84            android:enabled="true"
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+85            android:exported="true"
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+86            android:permission="android.permission.DUMP" >
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+88                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+91                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+94                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+97                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\lucas\.gradle\caches\8.13\transforms\57362c5988f1eb5628d28cc840c9407e\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+98            </intent-filter>
+99        </receiver>
+100    </application>
+101
+102</manifest>

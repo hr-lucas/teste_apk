@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Screen Capture</string>
+    <string name="accessibility_service_label">Screen Capture Service</string>
+    <string name="accessibility_service_description">Necessário para habilitar a captura de tela</string>
+    <string name="notification_channel_name">Captura de tela</string>
+    <string name="notification_title">Capturando tela…</string>
+    <string name="status_ready">Pronto. Toque para capturar a tela.</string>
+    <string name="status_capturing">Capturando…</string>
+    <string name="status_capturing_hint">No diálogo, selecione \"Compartilhar tela inteira\" e toque em Avançar.</string>
+    <string name="status_success">Captura realizada com sucesso!\nSalvo em: %1$s</string>
+    <string name="status_error">Erro ao capturar a tela.</string>
+    <string name="status_permission_denied">Permissão negada.</string>
+    <string name="status_accessibility_disabled">Serviço de acessibilidade desativado.</string>
+    <string name="btn_configure_accessibility">Ativar Acessibilidade</string>
+    <string name="accessibility_guide_title">Ative o Serviço de Acessibilidade</string>
+    <string name="accessibility_guide_instructions">1. Toque em \"Abrir Configurações\"\n2. Acesse \"Serviços instalados\"\n3. Encontre \"Screen Capture Service\" e ative\n4. Confirme e volte ao aplicativo</string>
+    <string name="notification_channel_result_name">Resultado da captura</string>
+    <string name="notification_result_success">Captura realizada com sucesso!</string>
+    <string name="notification_result_error">Erro ao capturar a tela</string>
+    <string name="notification_result_tap">Toque para ver o resultado</string>
+    <string name="btn_capture">Capturar Tela</string>
+    <string name="btn_open_settings">Abrir Configurações</string>
+</resources>
